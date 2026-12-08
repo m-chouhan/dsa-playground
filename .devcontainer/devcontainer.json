@@ -1,0 +1,13 @@
+{
+  "name": "DSA Playground",
+  "image": "mcr.microsoft.com/devcontainers/universal:linux",
+  "customizations": {
+    "vscode": {
+      "settings": {
+        "editor.inlineSuggest.enabled": false,
+        "github.copilot.enable": { "*": false },
+        "accessibility.signals.terminalBell": { "sound": "on" }
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+# Unlocked or plain-text solutions must never be committed
+solutions/
+
+__pycache__/
+*.class
+snake
+test_snake
+*.exe
+*.dSYM/
+.DS_Store

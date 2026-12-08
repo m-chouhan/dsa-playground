@@ -1,0 +1,4 @@
+*.sh text eol=lf
+*.txt text eol=lf
+*.enc binary
+*.wav binary
